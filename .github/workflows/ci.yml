@@ -28,7 +28,7 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           # 与 Dockerfile 里的 node:20 保持一致
-          node-version: 26.14.0
+          node-version: 26.15.0
           cache: npm
 
       # .npmrc 里是 legacy-peer-deps=true，npm ci 会照读，不要在这里额外加参数
